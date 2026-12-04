@@ -44,6 +44,7 @@
       <module fileurl="file://$PROJECT_DIR$/week13/sample13-2/sample13-2.iml" filepath="$PROJECT_DIR$/week13/sample13-2/sample13-2.iml" />
       <module fileurl="file://$PROJECT_DIR$/week13/sample13-3/sample13-3.iml" filepath="$PROJECT_DIR$/week13/sample13-3/sample13-3.iml" />
       <module fileurl="file://$PROJECT_DIR$/week13/sample13-4/sample13-4.iml" filepath="$PROJECT_DIR$/week13/sample13-4/sample13-4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week13/sample14-1/sample14-1.iml" filepath="$PROJECT_DIR$/week13/sample14-1/sample14-1.iml" />
       <module fileurl="file://$PROJECT_DIR$/test/test.iml" filepath="$PROJECT_DIR$/test/test.iml" />
       <module fileurl="file://$PROJECT_DIR$/test/untitled/untitled.iml" filepath="$PROJECT_DIR$/test/untitled/untitled.iml" />
       <module fileurl="file://$PROJECT_DIR$/week02/week02.iml" filepath="$PROJECT_DIR$/week02/week02.iml" />
@@ -53,6 +54,7 @@
       <module fileurl="file://$PROJECT_DIR$/week07/week07.iml" filepath="$PROJECT_DIR$/week07/week07.iml" />
       <module fileurl="file://$PROJECT_DIR$/week09/week09.iml" filepath="$PROJECT_DIR$/week09/week09.iml" />
       <module fileurl="file://$PROJECT_DIR$/week13/week13.iml" filepath="$PROJECT_DIR$/week13/week13.iml" />
+      <module fileurl="file://$PROJECT_DIR$/week14/week14.iml" filepath="$PROJECT_DIR$/week14/week14.iml" />
     </modules>
   </component>
 </project>
